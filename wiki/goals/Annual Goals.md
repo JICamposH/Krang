@@ -24,7 +24,7 @@ Metas concretas para este año. Cada una debe apuntar al [[North Star]].
 - **Área:** Salud mental
 - **Por qué importa:** Es la base del North Star. Sin esto, todo lo demás se construye sobre una grieta. Los episodios con alcohol son síntoma de lo que se guarda — la terapia es donde eso se trabaja.
 - **Métrica de éxito:** Primera sesión antes de que termine mayo. Mínimo 1 vez al mes sostenido hasta diciembre, ajustando frecuencia según lo que recomiende el psicólogo.
-- **Progreso:** 0%
+- **Progreso:** 25% — ✅ Cita agendada: 26 de mayo 2026
 
 ---
 
