@@ -1,48 +1,79 @@
 ---
 type: goal
 title: "SaaS WMS"
-status: exploring
+status: validating
 area: projects
-priority: 2
+priority: 1
 created: 2026-04-22
 updated: 2026-04-22
-tags: [proyecto, saas, wms, logistica]
-related: [SaaS Freight, SaaS Brokerage, GHL Setups]
+tags: [proyecto, saas, wms, logistica, crossborder, 3pl]
+related: [SaaS Brokerage, GHL Setups]
 ---
 
-# SaaS WMS
+# SaaS WMS — Cross-Border Freight Brokerage
 
-Warehouse Management System como producto SaaS para pequeñas y medianas empresas logísticas.
+WMS especializado para empresas de brokerage con operaciones 3PL en la frontera México-EE.UU.
+
+---
+
+## Nicho específico
+
+Empresas tipo **RL Jones** o **Logiade**: manejan 3PL, manufactura, agentes aduanales en ambos lados de la frontera, transportistas y documentación de cruce. No es un WMS genérico — es para este tipo de operación binacional con sus procesos específicos de aduana.
+
+> [!key-insight] Convergencia de ideas
+> Este producto absorbe [[SaaS Brokerage]]. Una empresa de este tipo necesita WMS + Brokerage en el mismo sistema. No son dos productos — son uno.
 
 ---
 
 ## Ventaja competitiva personal
 
-- Estoy construyendo uno ahora mismo como Senior Developer
-- Conozco los procesos reales, los puntos de dolor, lo que falta en el mercado
-- Puedo identificar qué funciones son las más valiosas para los usuarios
+- Experiencia directa trabajando con este tipo de empresa
+- Conocimiento profundo de los procesos reales, no teóricos
+- **Nota:** Contrato de confidencialidad con Xristy — el código y los datos son de ellos. Lo que es tuyo: el criterio, el dominio, el conocimiento del proceso.
 
-## Mercado objetivo
+---
 
-_(¿A quién le vendería? ¿Tamaño de empresa? ¿Industria específica dentro de logística?)_
+## El dolor que resuelve — MVP
 
-## Diferenciador
+**El proceso más manual, lento y propenso a error hoy:**
 
-_(¿Qué haría diferente al WMS actual o a los competidores?)_
+Recepción de mercancía en 3PL (receiving):
+1. El usuario recibe una factura en PDF
+2. Abre físicamente la caja
+3. Inspecciona manualmente que la mercancía concuerde con la factura
+4. Todo a ojo, sin sistema, sin validación automática
+
+Consecuencias: error humano, lentitud, sin trazabilidad, y en contexto aduanal — discrepancias que pueden costar caro en cruces.
+
+**El MVP resuelve esto:**
+- Leer el PDF de la factura automáticamente (OCR / parsing)
+- Guiar al usuario en la inspección ítem por ítem desde el sistema
+- Marcar discrepancias en tiempo real
+- Generar registro digital de cada recepción con foto y firma
+
+---
 
 ## Próximos pasos para validar
 
-- [ ] Identificar 3 competidores actuales y sus precios
-- [ ] Hablar con 2-3 personas en operaciones logísticas sobre sus dolores
-- [ ] Definir el MVP mínimo viable
+- [ ] Hablar con 1-2 personas en operaciones de una empresa similar (no Xristy) — confirmar que el problema de receiving es universal en el nicho
+- [ ] Identificar competidores que ya atienden este nicho: ¿alguno maneja bien aduana MX-USA?
+- [ ] Definir el stack tecnológico para el OCR de facturas
+- [ ] Armar un mockup del flujo de receiving para mostrarlo y obtener feedback
+- [ ] Establecer precio de referencia: ¿cuánto paga hoy una empresa así por software?
+
+---
 
 ## Riesgos
 
-- Alto esfuerzo inicial antes de primer ingreso
-- Requiere mantenimiento continuo una vez lanzado
+- Confidencialidad: no usar nada de Xristy — ni código, ni datos, ni documentos internos
+- Nicho pequeño en número de empresas (aunque disposición a pagar puede ser alta)
+- Requiere integración eventual con sistemas aduanales (VUCEM, AES, etc.) — complejidad real
+
+---
 
 ## Conexiones
 
 - [[Proyectos]] — vista general
-- [[North Star]] — ingreso alternativo para independencia
-- [[Carrera]] — aprovecha experiencia actual
+- [[North Star]] — el proyecto que da independencia económica
+- [[Carrera]] — la experiencia actual es el activo
+- [[SaaS Brokerage]] — absorbido en este producto
