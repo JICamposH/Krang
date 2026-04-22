@@ -19,29 +19,33 @@ Metas concretas para este año. Cada una debe apuntar al [[North Star]].
 
 ## Metas del año
 
-### 🎯 Meta 1 — _(nombre)_
+### 🎯 Meta 1 — Retomar la terapia
 
-- **Área:** _(carrera / salud / finanzas / etc)_
-- **Por qué importa:** _(conexión con North Star)_
-- **Métrica de éxito:** _(cómo sé que lo logré)_
+- **Área:** Salud mental
+- **Por qué importa:** Es la base del North Star. Sin esto, todo lo demás se construye sobre una grieta. Los episodios con alcohol son síntoma de lo que se guarda — la terapia es donde eso se trabaja.
+- **Métrica de éxito:** Primera sesión antes de que termine mayo. Mínimo 1 vez al mes sostenido hasta diciembre, ajustando frecuencia según lo que recomiende el psicólogo.
 - **Progreso:** 0%
 
 ---
 
-### 🎯 Meta 2 — _(nombre)_
+### 🎯 Meta 2 — SaaS WMS: MVP funcional
 
-- **Área:**
-- **Por qué importa:**
-- **Métrica de éxito:**
+- **Área:** Proyectos / independencia económica
+- **Por qué importa:** Es la alternativa que elimina la dependencia de un solo empleador. El nicho está definido (brokerage cross-border MX-USA), el dolor está identificado (receiving manual), solo falta construirlo.
+- **Métrica de éxito:** MVP funcional en privado antes del 31 de diciembre — el módulo de receiving operando: parseo de factura PDF, flujo de inspección guiado, registro digital de discrepancias.
 - **Progreso:** 0%
 
 ---
 
-### 🎯 Meta 3 — _(nombre)_
+### 🎯 Meta 3 — Base financiera para la casa
 
-- **Área:**
-- **Por qué importa:**
-- **Métrica de éxito:**
+- **Área:** Finanzas
+- **Por qué importa:** La casa propia es seguridad para la familia. No se puede comprar con crédito dañado ni sin enganche. Este año es construir la base — la compra viene después.
+- **Métrica de éxito al 31 dic:**
+  - Cuentas en collection: **0**
+  - Score de crédito: **~700 puntos**
+  - Ahorro para enganche: **$20,000**
+  - Los ahorros del retiro: **intactos**
 - **Progreso:** 0%
 
 ---
@@ -50,10 +54,10 @@ Metas concretas para este año. Cada una debe apuntar al [[North Star]].
 
 | Trimestre | Fecha | Notas |
 |-----------|-------|-------|
-| Q1 | — | _(revisar en abril)_ |
-| Q2 | — | |
-| Q3 | — | |
-| Q4 | — | |
+| Q1 | — | _(ya pasó — arrancar en Q2)_ |
+| Q2 | Jun 2026 | Terapia iniciada ✓/✗ · WMS: mockup hecho ✓/✗ · Collections: progreso |
+| Q3 | Sep 2026 | Terapia sostenida ✓/✗ · WMS: módulo receiving en dev · Score: X pts |
+| Q4 | Dic 2026 | Terapia: ✓/✗ · MVP funcional ✓/✗ · Collections 0 ✓/✗ · $20K ✓/✗ |
 
 ---
 
