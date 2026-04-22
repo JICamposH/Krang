@@ -1,0 +1,36 @@
+:root {
+  --wiki-goals:      #4fc1ff;
+  --wiki-learning:   #c586c0;
+  --wiki-people:     #dcdcaa;
+  --wiki-areas:      #ce9178;
+  --wiki-resources:  #6a9955;
+  --wiki-meta:       #569cd6;
+  --wiki-raw:        #808080;
+}
+
+/* Folder colors in file explorer */
+.nav-folder-title[data-path^="wiki/goals"]     { color: var(--wiki-goals); }
+.nav-folder-title[data-path^="wiki/learning"]  { color: var(--wiki-learning); }
+.nav-folder-title[data-path^="wiki/people"]    { color: var(--wiki-people); }
+.nav-folder-title[data-path^="wiki/areas"]     { color: var(--wiki-areas); }
+.nav-folder-title[data-path^="wiki/resources"] { color: var(--wiki-resources); }
+.nav-folder-title[data-path^="_meta"]          { color: var(--wiki-meta); }
+.nav-folder-title[data-path^=".raw"]           { color: var(--wiki-raw); opacity: 0.6; }
+
+/* Custom callouts */
+.callout[data-callout='contradiction'] {
+  --callout-color: 209, 105, 105;
+  --callout-icon: lucide-alert-triangle;
+}
+.callout[data-callout='gap'] {
+  --callout-color: 220, 220, 170;
+  --callout-icon: lucide-help-circle;
+}
+.callout[data-callout='key-insight'] {
+  --callout-color: 79, 193, 255;
+  --callout-icon: lucide-lightbulb;
+}
+.callout[data-callout='stale'] {
+  --callout-color: 128, 128, 128;
+  --callout-icon: lucide-clock;
+}

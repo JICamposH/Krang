@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude plugin *)",
+      "Bash(claude mcp *)",
+      "Bash(powershell -command ' *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
