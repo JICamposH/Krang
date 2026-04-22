@@ -7,20 +7,22 @@ updated: 2026-04-22T10:56:00
 # Recent Context
 
 ## Last Updated
-2026-04-22. Vault scaffolded desde cero. Primera sesión.
+2026-04-22. Primera sesión completa. North Star + Annual Goals definidos.
 
 ## Key Recent Facts
-- Vault creado hoy: Modo D (Personal Second Brain)
-- Propósito: metas, aprendizaje, proyectos personales
-- Estructura lista, sin contenido real aún — todo por poblar
+- **Familia:** esposa (33), hijo (7), hija (2) — prioridad #1 en todo
+- **Trabajo:** Senior Developer en Xristy (WMS), contrato de confidencialidad activo
+- **Proyecto principal:** [[SaaS WMS]] cross-border MX-USA para empresas tipo RL Jones / Logiade. MVP = módulo de receiving (parseo de factura PDF + inspección guiada). Status: exploración → validating.
+- **Finanzas:** en proceso de liquidar collections, reconstruir crédito. Meta: collections=0, score~700, $20K enganche.
+- **Terapia:** la dejó a medias. Meta 2026: retomar en mayo, 1 vez/mes mínimo.
 
 ## Recent Changes
-- Created: [[North Star]], [[Annual Goals]], [[Weekly Review Template]]
-- Created: áreas — [[Salud]], [[Finanzas]], [[Carrera]], [[Proyectos]], [[Creatividad]]
-- Created: índices — wiki/goals, wiki/learning, wiki/people, wiki/areas, wiki/resources
-- Created: _meta/index.md, _meta/log.md, este hot-cache
+- Completado: [[North Star]] — visión real, principios, no-negociables
+- Completado: [[Annual Goals]] — 3 metas con métricas concretas
+- Creado: [[SaaS WMS]], [[SaaS Brokerage]], [[SaaS Freight]], [[GHL Setups]]
+- SaaS Brokerage absorbido en SaaS WMS (mismo producto, mismo nicho)
 
 ## Active Threads
-- Usuario acaba de instalar el plugin claude-obsidian v1.4.3
-- Obsidian aún no instalado — vault listo para abrir cuando se instale
-- Siguiente paso: instalar Obsidian → abrir vault → empezar a ingestar fuentes en .raw/
+- Obsidian aún no instalado — instalar y abrir vault como próximo paso
+- SaaS WMS: próximo paso = hablar con alguien del nicho para validar el dolor de receiving
+- Terapia: agendar antes de fin de mayo
