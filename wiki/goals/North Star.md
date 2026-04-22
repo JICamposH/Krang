@@ -33,17 +33,17 @@ Mi familia es unida y alegre. Y ya no es solo la imagen que proyecto — tambié
 
 ## Principios que guían mis decisiones
 
-1. **Hacerlo bien o no hacerlo** — el camino fácil que no funciona no es una opción. Pero hacerlo bien incluye comunicar los tiempos.
-2. **Dependencia cero** — ninguna decisión importante debe depender de que alguien que no me respeta hable bien de mí.
-3. **Expresar en el momento** — lo que se guarda se acumula. Si algo me parece mal, lo digo sobrio, directo y a tiempo.
-4. **Familia primero, siempre** — las decisiones de carrera, proyecto y dinero se evalúan primero por cómo afectan a mi esposa, hijo e hija.
+1. **Familia primero, siempre** — las decisiones de carrera, proyecto y dinero se evalúan primero por cómo afectan a mi esposa, hijo e hija.
+2. **Hacerlo bien o no hacerlo** — el camino fácil que no funciona no es una opción. Pero hacerlo bien incluye comunicar los tiempos.
+3. **Dependencia cero** — ninguna decisión importante debe depender de que alguien que no me respeta hable bien de mí.
+4. **Expresar en el momento** — lo que se guarda se acumula. Si algo me parece mal, lo digo sobrio, directo y a tiempo.
 
 ---
 
 ## Lo que no negocio
 
-- **La terapia** — no la dejo a medias otra vez. Es la base de todo lo demás.
 - **Mi familia** — ningún proyecto, trabajo o ambición vale si les quita paz o presencia.
+- **La terapia** — no la dejo a medias otra vez. Es la base de todo lo demás.
 - **Mi criterio profesional** — si un empleador me hace quedar mal o me trata como prescindible sin razón, busco alternativa. No me quedo aguantando.
 - **La calidad de mi trabajo** — no entrego algo mal hecho por presión. Pero sí aprendo a negociar plazos en lugar de guardar silencio y fallar.
 
