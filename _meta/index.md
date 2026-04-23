@@ -44,6 +44,7 @@ Catálogo de todas las páginas del vault. Actualizar en cada ingest o creación
 |--------|------|--------|
 | [[Salud]] | health | active |
 | [[Finanzas]] | finance | active |
+| [[Reparación de Crédito]] | finance | active |
 | [[Carrera]] | career | active |
 | [[Proyectos]] | projects | active |
 | [[Creatividad]] | creative | active |
