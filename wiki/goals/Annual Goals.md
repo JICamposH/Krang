@@ -40,13 +40,22 @@ Metas concretas para este año. Cada una debe apuntar al [[North Star]].
 ### 🎯 Meta 3 — Base financiera para la casa
 
 - **Área:** Finanzas
-- **Por qué importa:** La casa propia es seguridad para la familia. No se puede comprar con crédito dañado ni sin enganche. Este año es construir la base — la compra viene después.
-- **Métrica de éxito al 31 dic:**
-  - Cuentas en collection: **0**
+- **Por qué importa:** La casa propia es seguridad para la familia. No se puede comprar con crédito dañado ni sin enganche. 2026 es construir la base — la compra real es en 2029, cuando el carro está pagado y el poder de compra hipotecario pasa de ~$200K a ~$285K.
+- **Métrica de éxito al 31 dic 2026** _(checkpoint, no meta final)_:
+  - Cuentas en collection: **0** (caen solas Jul–Sep 2026)
   - Score de crédito: **~700 puntos**
-  - Ahorro para enganche: **$20,000**
+  - Ahorro para enganche: **$20,000** (primer checkpoint — meta final es $40K en 2029)
   - Los ahorros del retiro: **intactos**
+- **Meta final — 2029:**
+  - Carro pagado (abr 2029) → $600/mes liberado
+  - Enganche acumulado: **~$40,000**
+  - Score: **720+**
+  - Pre-aprobación hipotecaria: jun 2029
+  - Casa calificada FHA: **~$285,000**
 - **Progreso:** 0%
+
+> [!key-insight] Por qué 2029 y no 2027
+> Con ingreso solo de Gabriel ($5,331/mes bruto, esposa no trabaja), el DTI con el carro activo limita la compra a ~$200K. Sin carro: ~$285K. Esperar 18 meses extra cuesta $12,600 en renta adicional pero gana $85K en poder de compra y $20K más de enganche. Ver [[Finanzas]] para el análisis completo.
 
 ---
 
